@@ -1,0 +1,2 @@
+GET 
+/odata/v4/processor/Customers?$select=firstName&amp;$expand=incidents
